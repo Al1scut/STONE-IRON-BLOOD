@@ -9994,7 +9994,7 @@ function loop(now){
  uiT-=dt;if(uiT<0){uiT=.15;hud()}
  requestAnimationFrame(loop);
 }
-loadScene('village');requestAnimationFrame(loop);
+clearAll();buildMap('village');requestAnimationFrame(loop);
 window.__sim={dolls,devices,props,spawn,clearAll,loadScene,loadMap,cam,view,step,setPlay,addProp,save,load,keys,mb,get me(){return me},get paused(){return paused}};
 /* ===================== 音響 (モノラル) ===================== */
 /* 距離減衰・空気吸収・残響・銃声合成・足音・声・連続音 */
